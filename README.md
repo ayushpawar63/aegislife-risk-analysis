@@ -4,6 +4,14 @@
 
 This project analyzes AegisLife policy and claims data to summarize claim activity, outcomes, regional patterns, and data quality. The workflow uses MySQL for data storage and SQL analysis, Python/Jupyter for validation and analysis, and Power BI for the interactive dashboard.
 
+## Business problem
+
+Insurance decision-makers need a dependable view of claims across products, regions, dates, and outcomes to understand where workload is concentrated, monitor claim decisions, and identify records that deserve operational review. When policy, customer, and claim data are spread across tables—or contain inconsistent statuses, unmatched records, and unusual date patterns—reported KPIs can be difficult to trust. That makes it harder to prioritize follow-up and distinguish a genuine business signal from a data-quality issue.
+
+This capstone addresses that reporting and decision-support problem by combining five AegisLife data tables and analyzing 6,000 customers, 9,500 policies, and 4,800 claims. It uses SQL, Python, and Power BI to define and cross-check claim KPIs, compare claim patterns across product, region, and time, and surface data that may need investigation. The business question is: **How can AegisLife use its policy and claims data to monitor claim activity and outcomes, focus operational review, and make better-informed decisions with transparent, quality-checked reporting?**
+
+The analysis identifies areas for investigation—such as the concentration of claims on October 31, unmatched regional claims, and fraud-flagged records. These are review signals, not proof of their causes or confirmed fraud. The project is descriptive decision support; it does not establish that an intervention will reduce costs or delays, and the dashboard's loss ratio is not a standard period-matched actuarial loss ratio (see limitations below).
+
 ## Data
 
 The MySQL database is named `aegislife_risk_analytics` and contains five tables:
