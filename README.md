@@ -6,11 +6,15 @@ This project analyzes AegisLife policy and claims data to summarize claim activi
 
 ## Business problem
 
-Insurance decision-makers need a dependable view of claims across products, regions, dates, and outcomes to understand where workload is concentrated, monitor claim decisions, and identify records that deserve operational review. When policy, customer, and claim data are spread across tables—or contain inconsistent statuses, unmatched records, and unusual date patterns—reported KPIs can be difficult to trust. That makes it harder to prioritize follow-up and distinguish a genuine business signal from a data-quality issue.
+The project brief describes AegisLife Insurance Pvt. Ltd., headquartered in Mumbai, as a mid-sized Indian life and general insurer. Policy issuance has grown 35% year over year for three years; the company has more than 2 million customer records and over 1,500 agents across six regions. Management faces three business challenges:
 
-This capstone addresses that reporting and decision-support problem by combining five AegisLife data tables and analyzing 6,000 customers, 9,500 policies, and 4,800 claims. It uses SQL, Python, and Power BI to define and cross-check claim KPIs, compare claim patterns across product, region, and time, and surface data that may need investigation. The business question is: **How can AegisLife use its policy and claims data to monitor claim activity and outcomes, focus operational review, and make better-informed decisions with transparent, quality-checked reporting?**
+1. High claim ratios may threaten profitability in some regions and product lines.
+2. Possible anomalies in claims data may point to inefficient or fraudulent processing and need investigation.
+3. Decision-makers lack a unified, real-time dashboard for monitoring the business.
 
-The analysis identifies areas for investigation—such as the concentration of claims on October 31, unmatched regional claims, and fraud-flagged records. These are review signals, not proof of their causes or confirmed fraud. The project is descriptive decision support; it does not establish that an intervention will reduce costs or delays, and the dashboard's loss ratio is not a standard period-matched actuarial loss ratio (see limitations below).
+The analysis responds by examining claim patterns and outcomes across products, regions, and time, surfacing records and data-quality issues for follow-up, and bringing key measures into a Power BI dashboard. It is intended to help management see where to investigate and prioritize review—not to prove fraud or explain its causes.
+
+**Dataset scope:** The company scale above comes from the project brief. This analysis uses the project dataset described below (6,000 customers, 9,500 policies, and 4,800 claims), not the insurer's full 2-million-plus customer population. The dashboard is a consolidated analytical view, not a verified live, real-time feed. Its findings are descriptive; they do not establish that claim ratios threaten profitability or that any proposed intervention will improve outcomes. The loss-ratio limitations are explained below.
 
 ## Data
 
